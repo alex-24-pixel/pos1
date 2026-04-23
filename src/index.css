@@ -1,0 +1,133 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* LAYOUT PRINCIPAL */
+.app {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+}
+
+/* TARJETAS */
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADER */
+h1 {
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* INPUTS */
+input {
+  padding: 10px;
+  margin-bottom: 10px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* BOTONES */
+button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+/* BOTONES COLORES */
+button {
+  background: #007bff;
+  color: white;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* BOTÓN ELIMINAR */
+button.delete {
+  background: #dc3545;
+}
+
+button.delete:hover {
+  background: #a71d2a;
+}
+
+/* BOTÓN + - */
+button.qty {
+  background: #6c757d;
+}
+
+button.qty:hover {
+  background: #545b62;
+}
+
+/* LISTA PRODUCTOS */
+.product {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* CARRITO ITEM */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+/* TOTAL */
+.total {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.total strong {
+  font-size: 22px;
+  color: #000;
+}
+
+/* SCROLL */
+.scroll {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+}
